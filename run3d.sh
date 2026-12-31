@@ -1,1 +1,72 @@
-c2V0IC11Cm1rZGlyIC1wIC9rYWdnbGUvd29ya2luZy92aWQgJiYgY2QgL2thZ2dsZS93b3JraW5nL3ZpZAppZiBbICEgLWQgM2FsIF07IHRoZW4gZ2l0IGNsb25lIC1xIC0tZGVwdGggMSBodHRwczovL2dpdGh1Yi5jb20vY29kZXNpZGRoYW50LzNkLWFuaW1hdG9yLWxpdGUgM2FsOyBmaQpjZCAzYWwvc2tpbGxzLzNkLWFuaW1hdG9yLWxpdGUKbm9kZSAtZSAicmVxdWlyZSgncHVwcGV0ZWVyLWNvcmUnKTtyZXF1aXJlLnJlc29sdmUoJ3RocmVlJykiIDI+L2Rldi9udWxsIHx8IG5wbSBpbnN0YWxsIC0tbm8tYXVkaXQgLS1uby1mdW5kID4gbnBtLmxvZyAyPiYxCmlmICEgbHMgY2hyb21lLyovY2hyb21lLWxpbnV4Ki9jaHJvbWUgPi9kZXYvbnVsbCAyPiYxOyB0aGVuIG5weCAteSBAcHVwcGV0ZWVyL2Jyb3dzZXJzIGluc3RhbGwgY2hyb21lQHN0YWJsZSAtLXBhdGggLiA+IGNocm9tZS5sb2cgMj4mMTsgZmkKbHMgY2hyb21lLyovY2hyb21lLWxpbnV4Ki9jaHJvbWUgfHwgeyBlY2hvIENIUk9NRV9NSVNTSU5HOyB0YWlsIC01IGNocm9tZS5sb2cgMj4vZGV2L251bGw7IGV4aXQgMTsgfQpDSFJPTUVfQklOPSQobHMgY2hyb21lLyovY2hyb21lLWxpbnV4Ki9jaHJvbWUgMj4vZGV2L251bGwgfCBoZWFkIC0xKQppZiBsZGQgIiRDSFJPTUVfQklOIiAyPi9kZXYvbnVsbCB8IGdyZXAgLXEgJ25vdCBmb3VuZCc7IHRoZW4KICBlY2hvIERFUFNfTUlTU0lORzsgYXB0LWdldCB1cGRhdGUgLXFxID4vZGV2L251bGwgMj4mMSB8fCB0cnVlCiAgREVQUz0ibGliYXNvdW5kMiBsaWJhdGstYnJpZGdlMi4wLTAgbGliYXRrMS4wLTAgbGliYXRzcGkyLjAtMCBsaWJjYWlybzIgbGliY3VwczIgbGliZGJ1cy0xLTMgbGliZHJtMiBsaWJnYm0xIGxpYmdsaWIyLjAtMCBsaWJuc3ByNCBsaWJuc3MzIGxpYnBhbmdvLTEuMC0wIGxpYnBhbmdvY2Fpcm8tMS4wLTAgbGlieDExLXhjYjEgbGlieGNvbXBvc2l0ZTEgbGlieGRhbWFnZTEgbGlieGZpeGVzMyBsaWJ4a2Jjb21tb24wIGxpYnhyYW5kcjIgbGlieHNobWZlbmNlMSIKICBmb3IgYiBpbiAkREVQUzsgZG8KICAgIGFwdC1nZXQgaW5zdGFsbCAteSAtcXEgLS1uby1pbnN0YWxsLXJlY29tbWVuZHMgIiRiIiA+L2Rldi9udWxsIDI+JjEgfHwgYXB0LWdldCBpbnN0YWxsIC15IC1xcSAtLW5vLWluc3RhbGwtcmVjb21tZW5kcyAiJGItdDY0IiA+L2Rldi9udWxsIDI+JjEgfHwgdHJ1ZQogIGRvbmUKICBlY2hvICJTVElMTCBNSVNTSU5HOiI7IGxkZCAiJENIUk9NRV9CSU4iIDI+L2Rldi9udWxsIHwgZ3JlcCAnbm90IGZvdW5kJyB8fCBlY2hvIE5PTkUKZWxzZQogIGVjaG8gREVQU19PSwpmaQplY2hvIFNFVFVQX09LCm5vZGUgcmVuZGVyLm1qcyAtLXN0aWxscz0wLDQsNy45IC0tc2l6ZT05NjB4NTQwIC0tbj0xIGV4YW1wbGVzL2xhbnRlcm5zID4gcHJvYmUubG9nIDI+JjEKdGFpbCAtNCBwcm9iZS5sb2cKcHl0aG9uMyAtIDw8J1BZJwppbXBvcnQgcmUKdD1bZmxvYXQoeCkgZm9yIHggaW4gcmUuZmluZGFsbChyJyhcZCtcLlxkKVxzKnMnLCBvcGVuKCdwcm9iZS5sb2cnKS5yZWFkKCkpXQpQPXNvcnRlZCh0KVtsZW4odCkvLzJdIGlmIHQgZWxzZSA2MC4wCnByaW50KCdwcm9iZTonLHQsJ21lZGlhbicsUCkKZnJhbWVzPTgqOCoxNTsgQj05LjUqMzYwMApwbGFuPU5vbmUKZm9yIHNpemUsbixtdWx0IGluIFsoJzk2MHg1NDAnLDQsNC4wKSwoJzk2MHg1NDAnLDIsMi4wKSwoJzY0MHgzNjAnLDQsMS4wKSwoJzY0MHgzNjAnLDIsMC41KSwoJzY0MHgzNjAnLDEsMC4yNSldOgogICAgY29zdD1tdWx0KlAqZnJhbWVzCiAgICBpZiBjb3N0PD1COgogICAgICAgIHBsYW49KHNpemUsbik7IHByaW50KCdQSUNLJyxzaXplLCduPSVkIGVzdCAlLjFmaCclKG4sY29zdC8zNjAwKSk7IGJyZWFrCmlmIG5vdCBwbGFuOgogICAgcGxhbj0oJzY0MHgzNjAnLDEpOyBwcmludCgnZmFsbGJhY2sgNjQweDM2MCBuPTEnKQpvcGVuKCdwbGFuLnR4dCcsJ3cnKS53cml0ZSgnJXMgJWQgMTUnJXBsYW4pClBZCnJlYWQgU0laRSBOIEZQUyA8IHBsYW4udHh0CmVjaG8gIlBMQU4gc2l6ZT0kU0laRSBuPSROIGZwcz0kRlBTIgpweXRob24zIC0gPDwnUFknCmltcG9ydCByZQpzPW9wZW4oJ3JlbmRlci5tanMnKS5yZWFkKCkKcz1zLnJlcGxhY2UoJ04gPSBOdW1iZXIoYXJncy5uIHx8IDE2KTsnLCdOID0gTnVtYmVyKGFyZ3MubiB8fCAxNiksXG4gIEZQUyA9IE51bWJlcihhcmdzLmZwcyB8fCAzMCk7JywxKQpzPXMucmVwbGFjZSgndG90YWwgPSBNYXRoLnJvdW5kKHNlY29uZHMgKiAzMCknLCd0b3RhbCA9IE1hdGgucm91bmQoc2Vjb25kcyAqIEZQUyknLDEpCnM9cy5yZXBsYWNlKCdhd2FpdCBkcmF3KGkgLyAzMCwgbmFtZShpKSk7JywnYXdhaXQgZHJhdyhpIC8gRlBTLCBuYW1lKGkpKTsnLDEpCnM9cmUuc3ViKHIiKCctZnJhbWVyYXRlJyxccypcblxzKiknMzAnIixyIlwxU3RyaW5nKEZQUykiLHMsY291bnQ9MSkKb2s9KCdhcmdzLmZwcycgaW4gcykgYW5kICgnc2Vjb25kcyAqIEZQUycgaW4gcykgYW5kICgnaSAvIEZQUycgaW4gcykgYW5kICgnU3RyaW5nKEZQUyknIGluIHMpCm9wZW4oJ3JlbmRlci5tanMnLCd3Jykud3JpdGUocykKcHJpbnQoJ2ZwcyBwYXRjaCBvaycgaWYgb2sgZWxzZSAnRlBTIFBBVENIIEZBSUxFRCcpClBZCnI9MDsgPiBsaXN0LnR4dApzaG90ICgpIHsgcj0kKChyKzEpKTsgZD0iciRyIjsgZWNobyAiPT09IFNIT1QgJHI6ICQqID09PSIKICBpZiBub2RlIHJlbmRlci5tanMgLS12aWRlbyAtLW49IiROIiAtLXNpemU9IiRTSVpFIiAtLWZwcz0iJEZQUyIgIiRAIiAtLW91dD0iJGQiID4gImxvZ18kci50eHQiIDI+JjEgJiYgWyAtcyAiJGQvdGVzdC5tcDQiIF07IHRoZW4KICAgIGVjaG8gImZpbGUgJyRQV0QvJGQvdGVzdC5tcDQnIiA+PiBsaXN0LnR4dDsgdGFpbCAtMiAibG9nXyRyLnR4dCIKICBlbHNlIGVjaG8gIlNIT1QgJHIgRkFJTEVEOiI7IHRhaWwgLTQgImxvZ18kci50eHQiOyBmaSB9CnNob3QgZXhhbXBsZXMvbGFudGVybnMKc2hvdCBleGFtcGxlcy9wYXBlci1ib2F0CnNob3QgZXhhbXBsZXMvbGlnaHRob3VzZQpzaG90IGV4YW1wbGVzL3JlZC11bWJyZWxsYQpzaG90IGV4YW1wbGVzL2xhbnRlcm5zIC0tcT1jYW09MF8xLjFfLTEuOF8wXzUuNV8tMjVfNTUKc2hvdCBleGFtcGxlcy9saWdodGhvdXNlIC0tcT1jYW09MjhfOV8xOF8zNl8yNF8tMTMyXzYwCnNob3QgZXhhbXBsZXMvcGFwZXItYm9hdCAtLXE9Y2FtPTE1MF8xLjFfNV80XzEyCnNob3QgZXhhbXBsZXMvbGFudGVybnMgLS1xPWNhbT0wXzAuOF8yXy0xMF84Xy02MF81MAplY2hvICJjbGlwcyBvazogJCh3YyAtbCA8IGxpc3QudHh0KS84IgppZiBbICIkKHdjIC1sIDwgbGlzdC50eHQpIiAtZ2UgMiBdOyB0aGVuCkZBREVTPSJmYWRlPXQ9aW46c3Q9MDpkPTAuNixmYWRlPXQ9b3V0OnN0PTcuNTpkPTAuNSxmYWRlPXQ9aW46c3Q9ODpkPTAuNSxmYWRlPXQ9b3V0OnN0PTE1LjU6ZD0wLjUsZmFkZT10PWluOnN0PTE2OmQ9MC41LGZhZGU9dD1vdXQ6c3Q9MjMuNTpkPTAuNSxmYWRlPXQ9aW46c3Q9MjQ6ZD0wLjUsZmFkZT10PW91dDpzdD0zMS41OmQ9MC41LGZhZGU9dD1pbjpzdD0zMjpkPTAuNSxmYWRlPXQ9b3V0OnN0PTM5LjU6ZD0wLjUsZmFkZT10PWluOnN0PTQwOmQ9MC41LGZhZGU9dD1vdXQ6c3Q9NDcuNTpkPTAuNSxmYWRlPXQ9aW46c3Q9NDg6ZD0wLjUsZmFkZT10PW91dDpzdD01NS41OmQ9MC41LGZhZGU9dD1vdXQ6c3Q9NTk6ZD0xIgpmZm1wZWcgLXkgLXYgZXJyb3IgLWYgY29uY2F0IC1zYWZlIDAgLWkgbGlzdC50eHQgLXZmICJzY2FsZT1vdXRfY29sb3JfbWF0cml4PWJ0NzA5Om91dF9yYW5nZT10diwkRkFERVMiIC1jOnYgbGlieDI2NCAtcHJlc2V0IG1lZGl1bSAtY3JmIDE4IC1waXhfZm10IHl1djQyMHAgLXIgIiRGUFMiIC1jb2xvcl9wcmltYXJpZXMgYnQ3MDkgLWNvbG9yX3RyYyBidDcwOSAtY29sb3JzcGFjZSBidDcwOSAtbW92ZmxhZ3MgK2Zhc3RzdGFydCBmaW5hbF9zaWxlbnQubXA0CmZmbXBlZyAteSAtdiBlcnJvciAtZiBsYXZmaSAtaSAiYW5vaXNlc3JjPWNvbG9yPWJyb3duOmFtcGxpdHVkZT0wLjY6c2VlZD03IiAtZiBsYXZmaSAtaSAic2luZT1mcmVxdWVuY3k9NTI6c2FtcGxlX3JhdGU9NDQxMDAiIC1maWx0ZXJfY29tcGxleCAiWzA6YV1sb3dwYXNzPWY9MjgwLGhpZ2hwYXNzPWY9NTUsdm9sdW1lPTAuMjIsdHJlbW9sbz1mPTAuMDg6ZD0wLjVbYTBdO1sxOmFddm9sdW1lPTAuMDVbYTFdO1thMF1bYTFdYW1peD1pbnB1dHM9MjpkdXJhdGlvbj1maXJzdCxhZmFkZT10PWluOmQ9Mi41LGFmYWRlPXQ9b3V0OnN0PTU2OmQ9NFthXSIgLW1hcCAiW2FdIiAtdCA2MCBhbWJpZW50LndhdgpmZm1wZWcgLXkgLXYgZXJyb3IgLWkgZmluYWxfc2lsZW50Lm1wNCAtaSBhbWJpZW50LndhdiAtYzp2IGNvcHkgLWM6YSBhYWMgLWI6YSAxNjBrIC1zaG9ydGVzdCBmaW5hbC5tcDQKY3AgLWYgZmluYWwubXA0IC9rYWdnbGUvd29ya2luZy92aWtzaXQzZF8xbWluLm1wNCAmJiBlY2hvIEZJTkFMX0NPUElFRApscyAtbGEgL2thZ2dsZS93b3JraW5nLyoubXA0CmZpCmVjaG8gQUxMX0RPTkUK
+set -u
+mkdir -p /kaggle/working/vid && cd /kaggle/working/vid
+if [ ! -d 3al ]; then git clone -q --depth 1 https://github.com/codesiddhant/3d-animator-lite 3al; fi
+cd 3al/skills/3d-animator-lite
+node -e "require('puppeteer-core');require.resolve('three')" 2>/dev/null || npm install --no-audit --no-fund > npm.log 2>&1
+if ! ls chrome/*/chrome-linux*/chrome >/dev/null 2>&1; then npx -y @puppeteer/browsers install chrome@stable --path . > chrome.log 2>&1; fi
+ls chrome/*/chrome-linux*/chrome || { echo CHROME_MISSING; tail -5 chrome.log 2>/dev/null; exit 1; }
+CHROME_BIN=$(ls chrome/*/chrome-linux*/chrome 2>/dev/null | head -1)
+if ldd "$CHROME_BIN" 2>/dev/null | grep -q 'not found'; then
+  echo DEPS_MISSING; apt-get update -qq >/dev/null 2>&1 || true
+  DEPS="libasound2 libatk-bridge2.0-0 libatk1.0-0 libatspi2.0-0 libcairo2 libcups2 libdbus-1-3 libdrm2 libgbm1 libglib2.0-0 libnspr4 libnss3 libpango-1.0-0 libpangocairo-1.0-0 libx11-xcb1 libxcomposite1 libxdamage1 libxfixes3 libxkbcommon0 libxrandr2 libxshmfence1"
+  for b in $DEPS; do
+    apt-get install -y -qq --no-install-recommends "$b" >/dev/null 2>&1 || apt-get install -y -qq --no-install-recommends "$b-t64" >/dev/null 2>&1 || true
+  done
+  echo "STILL MISSING:"; ldd "$CHROME_BIN" 2>/dev/null | grep 'not found' || echo NONE
+else
+  echo DEPS_OK
+fi
+echo SETUP_OK
+node render.mjs --stills=0,4,7.9 --size=960x540 --n=1 examples/lanterns > probe.log 2>&1
+tail -4 probe.log
+python3 - <<'PY'
+import re
+t=[float(x) for x in re.findall(r'(\d+\.\d)\s*s', open('probe.log').read())]
+P=sorted(t)[len(t)//2] if t else 60.0
+print('probe:',t,'median',P)
+frames=8*8*15; B=9.5*3600
+plan=None
+for size,n,mult in [('960x540',4,4.0),('960x540',2,2.0),('640x360',4,1.0),('640x360',2,0.5),('640x360',1,0.25)]:
+    cost=mult*P*frames
+    if cost<=B:
+        plan=(size,n); print('PICK',size,'n=%d est %.1fh'%(n,cost/3600)); break
+if not plan:
+    plan=('640x360',1); print('fallback 640x360 n=1')
+open('plan.txt','w').write('%s %d 15'%plan)
+PY
+read SIZE N FPS < plan.txt
+echo "PLAN size=$SIZE n=$N fps=$FPS"
+python3 - <<'PY'
+import re
+s=open('render.mjs').read()
+s=s.replace('N = Number(args.n || 16);','N = Number(args.n || 16),\n  FPS = Number(args.fps || 30);',1)
+s=s.replace('total = Math.round(seconds * 30)','total = Math.round(seconds * FPS)',1)
+s=s.replace('await draw(i / 30, name(i));','await draw(i / FPS, name(i));',1)
+s=re.sub(r"('-framerate',\s*\n\s*)'30'",r"\1String(FPS)",s,count=1)
+ok=('args.fps' in s) and ('seconds * FPS' in s) and ('i / FPS' in s) and ('String(FPS)' in s)
+open('render.mjs','w').write(s)
+print('fps patch ok' if ok else 'FPS PATCH FAILED')
+PY
+r=0; > list.txt
+shot () { r=$((r+1)); d="r$r"; echo "=== SHOT $r: $* ==="
+  if node render.mjs --video --n="$N" --size="$SIZE" --fps="$FPS" "$@" --out="$d" > "log_$r.txt" 2>&1 && [ -s "$d/test.mp4" ]; then
+    echo "file '$PWD/$d/test.mp4'" >> list.txt; tail -2 "log_$r.txt"
+  else echo "SHOT $r FAILED:"; tail -4 "log_$r.txt"; fi }
+shot examples/lanterns
+shot examples/paper-boat
+shot examples/lighthouse
+shot examples/red-umbrella
+shot examples/lanterns --q=cam=0_1.1_-1.8_0_5.5_-25_55
+shot examples/lighthouse --q=cam=28_9_18_36_24_-132_60
+shot examples/paper-boat --q=cam=150_1.1_5_4_12
+shot examples/lanterns --q=cam=0_0.8_2_-10_8_-60_50
+echo "clips ok: $(wc -l < list.txt)/8"
+if [ "$(wc -l < list.txt)" -ge 2 ]; then
+FADES="fade=t=in:st=0:d=0.6,fade=t=out:st=7.5:d=0.5,fade=t=in:st=8:d=0.5,fade=t=out:st=15.5:d=0.5,fade=t=in:st=16:d=0.5,fade=t=out:st=23.5:d=0.5,fade=t=in:st=24:d=0.5,fade=t=out:st=31.5:d=0.5,fade=t=in:st=32:d=0.5,fade=t=out:st=39.5:d=0.5,fade=t=in:st=40:d=0.5,fade=t=out:st=47.5:d=0.5,fade=t=in:st=48:d=0.5,fade=t=out:st=55.5:d=0.5,fade=t=out:st=59:d=1"
+ffmpeg -y -v error -f concat -safe 0 -i list.txt -vf "scale=out_color_matrix=bt709:out_range=tv,$FADES" -c:v libx264 -preset medium -crf 18 -pix_fmt yuv420p -r "$FPS" -color_primaries bt709 -color_trc bt709 -colorspace bt709 -movflags +faststart final_silent.mp4
+ffmpeg -y -v error -f lavfi -i "anoisesrc=color=brown:amplitude=0.6:seed=7" -f lavfi -i "sine=frequency=52:sample_rate=44100" -filter_complex "[0:a]lowpass=f=280,highpass=f=55,volume=0.22,tremolo=f=0.08:d=0.5[a0];[1:a]volume=0.05[a1];[a0][a1]amix=inputs=2:duration=first,afade=t=in:d=2.5,afade=t=out:st=56:d=4[a]" -map "[a]" -t 60 ambient.wav
+ffmpeg -y -v error -i final_silent.mp4 -i ambient.wav -c:v copy -c:a aac -b:a 160k -shortest final.mp4
+cp -f final.mp4 /kaggle/working/viksit3d_1min.mp4 && echo FINAL_COPIED
+ls -la /kaggle/working/*.mp4
+fi
+echo ALL_DONE
